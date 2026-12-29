@@ -1,0 +1,34 @@
+namespace Windoll98
+{
+	public static class OsSpritesData
+	{
+		public static readonly string[] Data =
+		{
+			"snk16", "................|.KKKK...........|KGGGVKKKKKKKK...|KGKWGGGGGGGGVK..|XXGGGGGGGGGGVK..|KVVVVVVVVVGGVK..|.KKKKKKKKKGGVK..|...KGGGGGGGGVK..|...KGGGGGGGGVK..|...KGGGVVVVVVKK.|...KGGVKKKKKKGGK|...KGGGGGGGVXXXX|...KGGGGGGGVXXXX|...KVVVVVVVVXXXX|....KKKKKKKKKKKK|................",
+			"juk16", "................|.......KKKKK....|......KWWWWOK...|......KWWOYYOK..|......KWOKYYOK..|......KWOKOYOK..|......KYOKKYOK..|......KYOKYYOK..|...KKKKYOKOOK...|..KWYYYYOKKK....|.KWWWYYYOK......|.KYYYYYYOK......|.KYYYYYYOK......|.KOOYYYOK.......|..KKOOOK........|....KKK.........",
+			"log16", "................|..XXXXX.GGGGG...|..XXXXX.GGGGG...|..XXXXX.GGGGG...|..XXXXX.GGGGG...|..XXXXX.GGGGG...|................|..YYYYY.BBBBB...|..YYYYY.BBBBB...|..YYYYY.BBBBB...|..YYYYY.BBBBB...|..YYYYY.BBBBB...|................|................|................|................",
+			"log8", "XXX.GGG.|XXX.GGG.|XXX.GGG.|........|YYY.BBB.|YYY.BBB.|YYY.BBB.|........",
+			"snk8", ".KKKKKK.|KGKGGGVK|KVVVVGVK|.KKKKGVK|KGGGGGVK|KGGVVVVK|KVVKKKXK|.KK...K.",
+			"juk8", "....KKK.|...KYYOK|...KYYOK|..KKYYOK|.KYYYOK.|KYYYYOK.|KOYYOK..|.KOOK...",
+			"snd8", "..K.....|.KK..K..|KKK.K.K.|KKK.K.K.|KKK.K.K.|.KK..K..|..K.....|........",
+			"plg8", "........|.K...K..|.K...K..|KKKKKKK.|KFFFFFK.|.KKKKK..|...K....|...K....",
+			"hour", "KKKKKKKKK|KYYYYYYYK|KYYYYYYYK|.KYYYYYK.|..KYYYK..|...KYK...|...KYK...|..KWYWK..|.KWWYWWK.|KWWWWWWWK|KWWWWWWWK|KKKKKKKKK",
+			"cur", "K..........|KK.........|KWK........|KWWK.......|KWWWK......|KWWWWK.....|KWWWWWK....|KWWWWWWK...|KWWWWWWWK..|KWWWWWWWWK.|KWWWWWKKKKK|KWWKWWK....|KWK.KWWK...|KK..KWWK...|.....KWWK..|.....KKKK..",
+			"cfg16", "......KKKK......|......KLLK......|.KKK..KLLK..KKK.|.KLLKKKLLKKKFFK.|.KLLLLLLLLLFFFK.|..KLLLLLLLFFFK..|...KLLLKKFFFK...|KKKLLKKNNKKFFKKK|KLLLLKKNNKKFFDDK|KKKLLLKKKKFFDKKK|..KLLFFFFFFDDK..|.KLLFFFFFFDDDDK.|.KLFKKKFFKKKDDK.|.KKK..KFDK..KKK.|......KDDK......|......KKKK......",
+			"cfg8", "..KKKK..|.KKLLKK.|KKLLFFKK|KLLKKFFK|KLFKKFFK|KKFFFFKK|.KKFFDK.|..KKKK..",
+			"dom16", "KOK..........KXK|KOOK........KXXK|.KOOK......KXXK.|..KOOKKKKKKXXK..|...KKOOOXXXKK...|...KOOOXXXXXK...|..KOKKKXXKKKXK..|.KOOYYXXXXYYXXK.|.KOOYKXXXXKYXXK.|.KOXXXXXXXXXXXK.|..KXXXKXXKXXXK..|...KXKWKWKKXK...|....KXKWKKXK....|.....KXXXXK.....|......KKKK......|................",
+			"dom8", "OK....KX|OOKKKKXX|KKOXXXKK|KOYXXYXK|KXXXXXXK|.KKWKKK.|..KKKK..|........",
+			"web16", "......KKKK......|....KKWWBWKK....|...KCWBWBBWBK...|..KCCWBWBBWBBK..|.KCWGGGWBGGGBBK.|.KCBGGGWBGGGBBK.|KCBBGGGWBBBWBBBK|KWWWWGWWWWWWWWWK|KBBBWGBWBBBWBBBK|KBBGGBBWGGGGBBBK|.KBGGBBWGGGGBBK.|.KBWWWWWGGGGWBK.|..KBBWBWBBWBBK..|...KBWBWBBWBK...|....KKWWBWKK....|......KKKK......",
+			"web8", "..KKKK..|.KCWBBK.|KGBWBGBK|KWWWWWWK|KBBWBGBK|KBGWBBBK|.KBWBBK.|..KKKK..",
+			"dmi0", "................|....XX....XX....|....XXX..XXX....|...XXXXXXXXXX...|..XXXXXXXXXXXX..|..XXYYXXXXYYXX..|..XXYYXXXXYYXX..|..XXXXXXXXXXXX..|..XXXKKKKKKXXX..|..XXXKXKXKXKXX..|..XXXXXXXXXXXX..|...XXXXXXXXXX...|..XX.XXXXXX.XX..|..XX..XXXX..XX..|.....XX..XX.....|....XX....XX....",
+			"dmi1", "................|....XX....XX....|...XXX....XXX...|...XXXXXXXXXX...|..XXXXXXXXXXXX..|..XXYYXXXXYYXX..|..XXYYXXXXYYXX..|..XXXXXXXXXXXX..|..XXXKKKKKKXXX..|..XXXXKXKXKXXX..|..XXXXXXXXXXXX..|...XXXXXXXXXX...|...XXXXXXXXXX...|..XX..XXXX..XX..|...XX..XX..XX...|..XX....XX......",
+			"dmb0", "................|..OO........OO..|..OOO......OOO..|..OOOOOOOOOOOO..|.OOOOOOOOOOOOOO.|.OOXXOOOOOOXXOO.|.OOXXOOOOOOXXOO.|.OOOOOOOOOOOOOO.|.OOWKWKWKWKWKWO.|.OOOKKKKKKKKOOO.|.OOOOOOOOOOOOOO.|..OOOOOOOOOOOO..|..OOO.OOOO.OOO..|..OO..OOOO..OO..|.....OO..OO.....|....OOO..OOO....",
+			"dmb1", "................|..OO........OO..|.OOO........OOO.|..OOOOOOOOOOOO..|.OOOOOOOOOOOOOO.|.OOXXOOOOOOXXOO.|.OOYYOOOOOOYYOO.|.OOOOOOOOOOOOOO.|.OOWKWKWKWKWKWO.|.OOOKKKKKKKKOOO.|.OOOOOOOOOOOOOO.|..OOOOOOOOOOOO..|..OOOOOOOOOOOO..|..OO..OOOO..OO..|...OO..OO..OO...|..OOO..OO..OOO..",
+			"dmed", "........|.WWWWWW.|.WWXXWW.|.WXXXXW.|.WXXXXW.|.WWXXWW.|.WWWWWW.|........",
+			"dmam", "........|.DDDDDD.|.DYYYYD.|.DYKYKD.|.DYKYKD.|.DYYYYD.|.DDDDDD.|........",
+			"dfir", "........|..YOO...|.YYOOO..|.YOOOOO.|.OOOOOX.|..OOOX..|...XX...|........",
+			"skl16", "................|.....KKKKKK.....|....KWWWWWWK....|...KWWWWWWWWK...|..KWKKKWWKKKLK..|..KWKKKKKKKKLK..|..KWKKKKKKKKLK..|..KWKKKKKKKKLK..|...KWWWKKLLLK...|...KKKKKKKKKK...|....KWKWKLKK....|....KWKWKLKK....|....KWKWKLKK....|.....KKKKKK.....|......KKKK......|................",
+			"skl8", "..KKKK..|.KWWWWK.|KWKWWKWK|KWKWWKWK|KWWKKWWK|.KWKWKK.|.KWKWWK.|..KKKK..",
+		};
+	}
+}
